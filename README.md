@@ -134,4 +134,4 @@ SPECTRUM_GUARDIAN_SINGLEFILE
 
 ---
 
-*Final Year ECE Project — Hybrid AI Modulation Intelligence System*
+*First Year ECE Project — Hybrid AI Modulation Intelligence System*
